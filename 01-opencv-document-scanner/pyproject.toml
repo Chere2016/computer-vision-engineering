@@ -1,0 +1,33 @@
+# basic facts about the project
+[project]
+name = "opencv-document-scanner"
+version = "0.1.0"
+description = "Classic image processing with OpenCV, and a document scanner that flattens phone photos of receipts"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+# packages the notebooks and the scanner need
+dependencies = [
+    # images as NumPy arrays, filters, contours and perspective warps
+    "opencv-python-headless>=4.10",
+    "numpy>=2.0",
+    "matplotlib>=3.9",
+    # read the CORD dataset file, only for get_data.py
+    "pandas>=2.2",
+    "pyarrow>=17",
+]
+
+# packages needed only to work on the code
+[dependency-groups]
+dev = ["ipykernel", "nbconvert", "pytest>=8.3", "ruff>=0.14"]
+
+# this is a notebook project, not an installable package
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 110
+
+# pytest finds the src folder from the project folder
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
