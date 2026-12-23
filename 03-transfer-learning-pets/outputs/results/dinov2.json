@@ -1,0 +1,90 @@
+{
+ "model": "dinov2",
+ "seed": 0,
+ "parameters": 21643045,
+ "val_acc": 0.962059620596206,
+ "test_acc": 0.9430362496593078,
+ "train_minutes": 0.7257251262664794,
+ "history": [
+  {
+   "stage": "head only",
+   "epoch": 1,
+   "train_loss": 1.567454806729859,
+   "train_acc": 0.7310049019607843,
+   "val_acc": 0.948509485094851,
+   "seconds": 5.269710063934326
+  },
+  {
+   "stage": "head only",
+   "epoch": 2,
+   "train_loss": 0.9674684276767805,
+   "train_acc": 0.9402573529411765,
+   "val_acc": 0.9539295392953929,
+   "seconds": 4.274845123291016
+  },
+  {
+   "stage": "head only",
+   "epoch": 3,
+   "train_loss": 0.9123560494067622,
+   "train_acc": 0.9610906862745098,
+   "val_acc": 0.962059620596206,
+   "seconds": 4.261023044586182
+  },
+  {
+   "stage": "head only",
+   "epoch": 4,
+   "train_loss": 0.8824165042708901,
+   "train_acc": 0.9684436274509803,
+   "val_acc": 0.94579945799458,
+   "seconds": 4.228609800338745
+  },
+  {
+   "stage": "head only",
+   "epoch": 5,
+   "train_loss": 0.8661099660630319,
+   "train_acc": 0.9721200980392157,
+   "val_acc": 0.959349593495935,
+   "seconds": 4.242076635360718
+  },
+  {
+   "stage": "head only",
+   "epoch": 6,
+   "train_loss": 0.8548968586267209,
+   "train_acc": 0.9754901960784313,
+   "val_acc": 0.962059620596206,
+   "seconds": 4.297478199005127
+  },
+  {
+   "stage": "head only",
+   "epoch": 7,
+   "train_loss": 0.8459329873907799,
+   "train_acc": 0.9776348039215687,
+   "val_acc": 0.959349593495935,
+   "seconds": 4.23746919631958
+  },
+  {
+   "stage": "head only",
+   "epoch": 8,
+   "train_loss": 0.8418215969029594,
+   "train_acc": 0.9803921568627451,
+   "val_acc": 0.962059620596206,
+   "seconds": 4.254566431045532
+  },
+  {
+   "stage": "head only",
+   "epoch": 9,
+   "train_loss": 0.8332263044282502,
+   "train_acc": 0.9825367647058824,
+   "val_acc": 0.962059620596206,
+   "seconds": 4.249036073684692
+  },
+  {
+   "stage": "head only",
+   "epoch": 10,
+   "train_loss": 0.8362058950405494,
+   "train_acc": 0.9822303921568627,
+   "val_acc": 0.962059620596206,
+   "seconds": 4.227834939956665
+  }
+ ]
+}
