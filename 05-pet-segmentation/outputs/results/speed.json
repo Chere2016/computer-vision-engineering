@@ -1,0 +1,14 @@
+{
+ "U-Net": {
+  "parameters (millions)": 24.4,
+  "file size (MB)": 97.9,
+  "CPU ms per photo": 94.1,
+  "GPU ms per photo": 4.8
+ },
+ "YOLO26n-seg": {
+  "parameters (millions)": 2.7,
+  "file size (MB)": 6.6,
+  "CPU ms per photo": 31.3,
+  "GPU ms per photo": 7.3
+ }
+}

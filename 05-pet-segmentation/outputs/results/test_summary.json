@@ -1,0 +1,18 @@
+{
+ "U-Net": {
+  "photos": 3669,
+  "mean IoU per photo": 0.9702975319625354,
+  "mean Dice per photo": 0.9820256011914558,
+  "IoU over all pixels": 0.9625223311296863,
+  "Dice over all pixels": 0.9809033159644402,
+  "ms per photo (GPU, whole step)": 10.098309000113659
+ },
+ "YOLO26n-seg": {
+  "photos": 3669,
+  "mean IoU per photo": 0.9262540573597768,
+  "mean Dice per photo": 0.9578989471997222,
+  "IoU over all pixels": 0.9233342885200764,
+  "Dice over all pixels": 0.9601391646072537,
+  "ms per photo (GPU, whole step)": 12.106385999686609
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "train_minutes": 10.487867045402528,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.394501050807608,
+   "photos": 369,
+   "mean IoU per photo": 0.9204518774045182,
+   "mean Dice per photo": 0.9527558988804679,
+   "IoU over all pixels": 0.9194732631102823,
+   "Dice over all pixels": 0.9580474818600841,
+   "seconds": 32.10398578643799
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.15885029013440446,
+   "photos": 369,
+   "mean IoU per photo": 0.9303914147882077,
+   "mean Dice per photo": 0.9588215212634175,
+   "IoU over all pixels": 0.9254324608892239,
+   "Dice over all pixels": 0.9612723164143921,
+   "seconds": 31.005168914794922
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.13450679712865538,
+   "photos": 369,
+   "mean IoU per photo": 0.8725228603597053,
+   "mean Dice per photo": 0.9255961753215897,
+   "IoU over all pixels": 0.8643080144411112,
+   "Dice over all pixels": 0.9272158975299116,
+   "seconds": 31.261047840118408
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.10789153638105949,
+   "photos": 369,
+   "mean IoU per photo": 0.9473150742517125,
+   "mean Dice per photo": 0.9689968206660919,
+   "IoU over all pixels": 0.9489780758990022,
+   "Dice over all pixels": 0.9738211913556477,
+   "seconds": 31.190991163253784
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.08941071978724986,
+   "photos": 369,
+   "mean IoU per photo": 0.9457718595261436,
+   "mean Dice per photo": 0.9683217474530482,
+   "IoU over all pixels": 0.9461487632523706,
+   "Dice over all pixels": 0.9723293317733666,
+   "seconds": 31.24827218055725
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.06071006338500861,
+   "photos": 369,
+   "mean IoU per photo": 0.9615690675999559,
+   "mean Dice per photo": 0.9779577776509952,
+   "IoU over all pixels": 0.9617329376978562,
+   "Dice over all pixels": 0.980493235563934,
+   "seconds": 31.307454109191895
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.05350387799870042,
+   "photos": 369,
+   "mean IoU per photo": 0.9506234792265428,
+   "mean Dice per photo": 0.9717319307326862,
+   "IoU over all pixels": 0.9525077069868165,
+   "Dice over all pixels": 0.9756762583608567,
+   "seconds": 31.358612537384033
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.046021801211590906,
+   "photos": 369,
+   "mean IoU per photo": 0.9646843735251169,
+   "mean Dice per photo": 0.9800625915155383,
+   "IoU over all pixels": 0.9632410648607462,
+   "Dice over all pixels": 0.9812764026806555,
+   "seconds": 31.365850687026978
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.0421534436031525,
+   "photos": 369,
+   "mean IoU per photo": 0.9572813303577966,
+   "mean Dice per photo": 0.9750097222081872,
+   "IoU over all pixels": 0.9583905174408048,
+   "Dice over all pixels": 0.9787532250648507,
+   "seconds": 31.407310724258423
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.034858940548977806,
+   "photos": 369,
+   "mean IoU per photo": 0.963038716789514,
+   "mean Dice per photo": 0.9786958041739513,
+   "IoU over all pixels": 0.9637200783221587,
+   "Dice over all pixels": 0.9815249015996009,
+   "seconds": 31.524492025375366
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.02588386513130034,
+   "photos": 369,
+   "mean IoU per photo": 0.9720266596378838,
+   "mean Dice per photo": 0.9844265881079259,
+   "IoU over all pixels": 0.9729301051008795,
+   "Dice over all pixels": 0.9862793441951476,
+   "seconds": 31.467265844345093
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.01997293679504791,
+   "photos": 369,
+   "mean IoU per photo": 0.9748171040164876,
+   "mean Dice per photo": 0.9859321863106534,
+   "IoU over all pixels": 0.9749114156925973,
+   "Dice over all pixels": 0.9872963495435545,
+   "seconds": 31.52206015586853
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.017387228394017636,
+   "photos": 369,
+   "mean IoU per photo": 0.9730695759110641,
+   "mean Dice per photo": 0.9849172629853685,
+   "IoU over all pixels": 0.9730204838875417,
+   "Dice over all pixels": 0.9863257800246964,
+   "seconds": 31.552664756774902
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.014232374164863552,
+   "photos": 369,
+   "mean IoU per photo": 0.9719146736504033,
+   "mean Dice per photo": 0.9842616445332042,
+   "IoU over all pixels": 0.9727395869791045,
+   "Dice over all pixels": 0.9861814437136937,
+   "seconds": 31.563903093338013
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.013447107179813738,
+   "photos": 369,
+   "mean IoU per photo": 0.9756225996955212,
+   "mean Dice per photo": 0.9863070394934101,
+   "IoU over all pixels": 0.9751905308943722,
+   "Dice over all pixels": 0.9874394552233936,
+   "seconds": 31.547352075576782
+  },
+  {
+   "epoch": 16,
+   "train_loss": 0.011706220483389294,
+   "photos": 369,
+   "mean IoU per photo": 0.9748259036877401,
+   "mean Dice per photo": 0.9858082616795999,
+   "IoU over all pixels": 0.9750025821971738,
+   "Dice over all pixels": 0.9873430961416685,
+   "seconds": 31.545243501663208
+  },
+  {
+   "epoch": 17,
+   "train_loss": 0.010565752311591601,
+   "photos": 369,
+   "mean IoU per photo": 0.9761870238496166,
+   "mean Dice per photo": 0.9866618283811069,
+   "IoU over all pixels": 0.9760905508807077,
+   "Dice over all pixels": 0.9879006308143945,
+   "seconds": 31.55975341796875
+  },
+  {
+   "epoch": 18,
+   "train_loss": 0.00965462554838436,
+   "photos": 369,
+   "mean IoU per photo": 0.9757604631614375,
+   "mean Dice per photo": 0.9863267161327406,
+   "IoU over all pixels": 0.9751345079536089,
+   "Dice over all pixels": 0.9874107348404572,
+   "seconds": 31.550275325775146
+  },
+  {
+   "epoch": 19,
+   "train_loss": 0.00965960004177053,
+   "photos": 369,
+   "mean IoU per photo": 0.9748313322307943,
+   "mean Dice per photo": 0.9856916964825766,
+   "IoU over all pixels": 0.9741270724231776,
+   "Dice over all pixels": 0.9868939907981383,
+   "seconds": 31.520310401916504
+  },
+  {
+   "epoch": 20,
+   "train_loss": 0.009012827769518622,
+   "photos": 369,
+   "mean IoU per photo": 0.9759619610404632,
+   "mean Dice per photo": 0.9864316368380561,
+   "IoU over all pixels": 0.9754947042550872,
+   "Dice over all pixels": 0.9875953624719267,
+   "seconds": 31.530463933944702
+  }
+ ]
+}

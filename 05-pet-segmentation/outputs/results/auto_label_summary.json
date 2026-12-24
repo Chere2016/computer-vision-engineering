@@ -1,0 +1,13 @@
+{
+ "photos": 50,
+ "pet found by detector": 49,
+ "mean IoU, SAM alone": 0.9546492213914684,
+ "flagged for a person": 14,
+ "mean IoU of flagged, before clicks": 0.8849921244784884,
+ "mean IoU of not flagged": 0.9817380924131827,
+ "bad masks (IoU < 0.85)": 3,
+ "bad masks caught by the check": 2,
+ "mean IoU of flagged, after clicks": 0.9384060709264718,
+ "mean IoU, all photos after clicks": 0.9696051263969037,
+ "simulated clicks in total": 7
+}

@@ -1,0 +1,39 @@
+# basic facts about the project
+[project]
+name = "pet-segmentation"
+version = "0.1.0"
+description = "Pixel-level segmentation of pets: a U-Net, YOLO26-seg and SAM 2.1 auto-labelling compared"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+# packages the training, the notebook and the labelling need
+dependencies = [
+    "torch>=2.6",
+    "torchvision>=0.21",
+    # U-Net with a pretrained encoder
+    "segmentation-models-pytorch>=0.5",
+    # YOLO26-seg and SAM 2.1 (AGPL-3.0 licence)
+    "ultralytics>=8.4",
+    "opencv-python-headless>=4.10",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "pyarrow>=17",
+    "matplotlib>=3.9",
+    # the small click-to-fix labelling page (label_tool.py)
+    "gradio>=6.34",
+]
+
+# packages needed only to work on the code
+[dependency-groups]
+dev = ["ipykernel", "nbconvert", "pytest>=8.3", "ruff>=0.14"]
+
+# this is a notebook project, not an installable package
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 110
+
+# pytest finds the src folder from the project folder
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
