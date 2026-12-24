@@ -58,3 +58,17 @@ jobs:
       - run: uv run ruff check .
       - run: uv run ruff format --check .
       - run: uv run pytest
+
+  # YOLO safety gear detection: lint, format and tests (no data or model needed)
+  yolo-safety-gear-detection:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: 04-yolo-safety-gear-detection
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run pytest

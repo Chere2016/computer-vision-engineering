@@ -1,0 +1,36 @@
+# basic facts about the project
+[project]
+name = "yolo-detection-tracking"
+version = "0.1.0"
+description = "Fine-tuning a YOLO26 detector on construction safety gear, failure analysis, and tracking with line counting"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+# packages the training, the notebook and the tracking script need
+dependencies = [
+    # YOLO models: training, validation, prediction and tracking (AGPL-3.0 licence)
+    "ultralytics>=8.4",
+    "torch>=2.6",
+    "torchvision>=0.21",
+    "opencv-python-headless>=4.10",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+    # the matching step of the ByteTrack tracker; listed here so Ultralytics doesn't install it by itself
+    "lap>=0.5.12",
+]
+
+# packages needed only to work on the code
+[dependency-groups]
+dev = ["ipykernel", "nbconvert", "pytest>=8.3", "ruff>=0.14"]
+
+# this is a notebook project, not an installable package
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 110
+
+# pytest finds the src folder from the project folder
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
