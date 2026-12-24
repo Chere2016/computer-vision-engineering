@@ -1,6 +1,6 @@
 """Turn a part of an .mp4 video into a small GIF for the README.
 
-uv run python src/make_gif.py runs/live_test.mp4 outputs/live_demo.gif --start 20 --seconds 6
+uv run python src/make_gif.py runs/live_test.mp4 outputs/live_demo.gif --start 20 --seconds 8
 """
 
 import argparse

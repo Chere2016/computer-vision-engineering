@@ -77,13 +77,19 @@ The [edge/](edge) folder has its own environment with only `onnxruntime`, `numpy
 | ONNX Runtime, float32 | 29.9 FPS | 22.2 FPS |
 | ONNX Runtime, INT8 (head float32) | 29.1 FPS | **28.1 FPS** |
 
+**On my webcam** (640 × 480, float32, all cores): 23 FPS on average over 20 seconds, including the camera's first second of warm-up, and 27 to 29 FPS once running. I'm found as Person (confidence 0.84 to 0.90). No gear or missing-gear boxes appear: the model learned from wide building-site photos, where a head is a few dozen pixels, not from close-ups.
+
+![Live webcam demo](outputs/webcam_demo.gif)
+
+My face is pixelated in the GIF for privacy. [src/blur_faces.py](src/blur_faces.py) finds it in every frame with YuNet, a small face detector from OpenCV's model zoo, and covers it with large blocks.
+
 ## What I would choose
 
 - **Laptop or server, no GPU:** ONNX Runtime float32. 2.6 times faster than PyTorch, no accuracy lost, a small install.
 - **Raspberry Pi or similar:** ONNX Runtime INT8 with the head in float32. A third of the size, faster on few cores; check mAP first.
 - **NVIDIA GPU or Jetson:** TensorRT float16. Try INT8 only if that's not fast enough, and measure what it costs.
 
-**Limits.** The live demo uses OpenCV's sample video; the webcam command is below. I did not test on a real Raspberry Pi or phone: the "4 cores" column limits threads on a fast laptop CPU, and a Pi's cores are several times slower. The mAP comes from the 200 validation photos used in lab 04, so it shows the change between versions, not a fresh test score.
+**Limits.** I did not test on a real Raspberry Pi or phone: the "4 cores" column limits threads on a fast laptop CPU, and a Pi's cores are several times slower. The mAP comes from the 200 validation photos used in lab 04, so it shows the change between versions, not a fresh test score.
 
 ## Run it
 
@@ -104,7 +110,8 @@ uv sync
 uv run python live.py --source 0                                   # webcam, press q to stop
 uv run python live.py --source ../data/videos/vtest.avi --save ../runs/live.mp4 --no-show
 uv run python live.py --source 0 --save ../runs/webcam.mp4 --seconds 20   # record a webcam clip
-cd .. && uv run python src/make_gif.py runs/webcam.mp4 outputs/webcam_demo.gif --seconds 8
+cd .. && uv run python src/make_gif.py runs/webcam.mp4 outputs/webcam_demo.gif --start 4 --seconds 8
+uv run python src/blur_faces.py outputs/webcam_demo.gif outputs/webcam_demo.gif   # hide faces before sharing
 ```
 
 The [notebook](notebooks/01_realtime_onnx.ipynb) has every step and number.

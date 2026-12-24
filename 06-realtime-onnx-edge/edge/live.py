@@ -43,7 +43,9 @@ def main():
             break  # end of the video, or the camera stopped
         model_tick = time.perf_counter()
         boxes, scores, classes = detector(frame, args.conf)
-        model_ms = 0.9 * model_ms + 0.1 * (time.perf_counter() - model_tick) * 1000 if frames else 0.0
+        this_ms = (time.perf_counter() - model_tick) * 1000
+        # smoothed like the FPS; the first frame starts the average at its own time
+        model_ms = 0.9 * model_ms + 0.1 * this_ms if frames else this_ms
         draw(frame, boxes, scores, classes, detector.names)
         # FPS of the whole loop (read + detect + draw), smoothed so the number doesn't flicker
         now = 1 / max(time.perf_counter() - tick, 1e-6)
