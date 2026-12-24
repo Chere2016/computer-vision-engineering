@@ -1,0 +1,44 @@
+# basic facts about the project
+[project]
+name = "realtime-onnx-edge"
+version = "0.1.0"
+description = "The safety gear detector made fast: live video with FPS, ONNX Runtime without PyTorch, INT8 quantisation"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+# packages for exporting, quantising and benchmarking (the edge/ folder has its own, much smaller list)
+dependencies = [
+    "torch>=2.6",
+    # YOLO26 training, export and mAP (AGPL-3.0 licence)
+    "ultralytics>=8.4",
+    # ONNX: the model file format; onnxslim tidies the exported graph
+    "onnx>=1.17",
+    "onnxslim>=0.1.50",
+    # ONNX Runtime runs ONNX models and does the INT8 quantisation
+    "onnxruntime>=1.20",
+    # the full OpenCV, with windows to show the live video
+    "opencv-python>=4.10",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+]
+
+[project.optional-dependencies]
+tensorrt = [
+    "tensorrt-cu13>=11",
+]
+
+# packages needed only to work on the code
+[dependency-groups]
+dev = ["ipykernel", "nbconvert", "pytest>=8.3", "ruff>=0.14"]
+
+# this is a notebook project, not an installable package
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 110
+
+# pytest finds the src and edge folders from the project folder
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

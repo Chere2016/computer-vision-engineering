@@ -1,0 +1,8 @@
+model,file MB,mAP50,mAP50-95,GPU ms,CPU ms,"CPU ms, 4 cores",CPU FPS
+"PyTorch, float32",5.446,0.7496,0.5366,7.3933,52.9245,49.8645,18.8949
+"ONNX Runtime, float32",9.8631,0.7496,0.5366,,20.6952,32.7741,48.3204
+"ONNX Runtime, INT8 (head float)",3.1262,0.7459,0.5222,,23.4841,25.2623,42.5819
+"ONNX Runtime, INT8 everywhere",3.0614,0.0,0.0,,20.6419,25.2006,48.4451
+"TensorRT, float32",88.7176,0.7499,0.5363,2.5818,,,
+"TensorRT, float16",57.2965,0.7483,0.5355,1.4966,,,
+"TensorRT, INT8 (head float)",73.1676,0.7388,0.5055,2.4583,,,

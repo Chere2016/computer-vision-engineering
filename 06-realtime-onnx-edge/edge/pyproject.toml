@@ -1,0 +1,16 @@
+# the package for the device: only what is needed to run the detector, no PyTorch
+[project]
+name = "ppe-detector-edge"
+version = "0.1.0"
+description = "Run the safety gear detector with ONNX Runtime only"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # runs the .onnx model on the CPU
+    "onnxruntime>=1.20",
+    "numpy>=2.0",
+    # reads the camera or video, draws, shows the window
+    "opencv-python>=4.10",
+]
+
+[tool.uv]
+package = false

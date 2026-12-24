@@ -1,0 +1,4 @@
+{"model": "ppe_yolo26n.onnx", "threads": "all", "frames": 795, "seconds": 26.57, "average FPS": 29.9}
+{"model": "ppe_yolo26n.onnx", "threads": 4, "frames": 795, "seconds": 35.77, "average FPS": 22.2}
+{"model": "ppe_yolo26n_int8.onnx", "threads": "all", "frames": 795, "seconds": 27.28, "average FPS": 29.1}
+{"model": "ppe_yolo26n_int8.onnx", "threads": 4, "frames": 795, "seconds": 28.25, "average FPS": 28.1}
